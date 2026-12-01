@@ -151,7 +151,7 @@ export default function About() {
             <Reveal>
               <div className="aspect-[4/3] rounded-sm overflow-hidden relative">
                 <img
-                  src="/images/site/atelier.jpg"
+                  src="/images/site/atelier.jpeg"
                   alt="Atelier LenuxWood"
                   className="w-full h-full object-cover"
                 />

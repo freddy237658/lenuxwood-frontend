@@ -1,5 +1,5 @@
 // Adresse officielle de l'atelier LenuxWood
-export const ATELIER_ADDRESS = 'Hôtel Repos ROIS, Douala, Cameroun'
+export const ATELIER_ADDRESS = 'Kotto Centre Commercial de bangue, Douala, Cameroun'
 
 // Lien direct de partage Google Maps (ouvre l'application native ou le site Google Maps avec l'épingle exacte)
 export const MAP_DIRECT_URL = 'https://maps.app.goo.gl/3heYDRb41Eygb3wbA'
